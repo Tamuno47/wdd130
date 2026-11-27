@@ -32,9 +32,12 @@
             <p>The header has three child elements: <code>&lt;img&gt;</code>, <code>&lt;div&gt;</code>, and <code>&lt;nav&gt;</code></p>
             <p>These elements are grid items since their parent is a grid container and so these elements participate in the grid layout.</p>
             <p>The header uses the following CSS declarations to create the grid layout:</p>
-            <pre><code>display: grid;
- grid-template-columns: 120px 1fr 1fr;
- align-items: center;</code></pre>
+            <pre>
+                <code>display: grid;
+                grid-template-columns: 120px 1fr 1fr;
+                align-items: center;
+                </code>
+            </pre>
 
             <p>As a result, the header is divided into three areas: a logo area, a title area, and a navigation area that are side by side.</p>
 
@@ -50,8 +53,11 @@
             <p>This navigation is an example of a CSS Flexbox layout. It uses the <code>display: flex;</code> property to create a flexible layout.</p>
             <p>The nav has one child element: <code>&lt;ul&gt;</code> which has to be the flex container because its child elements (the list items) need to work together as flex items.</p>
             <p>The <code>ul</code> with the class of <code>navigation</code> uses the following CSS declarations to create the flex layout:</p>
-            <pre><code>display: flex;
- list-style: none;</code></pre>
+            <pre>
+                <code>display: flex;
+                    list-style: none;
+                </code>
+            </pre>
 
             <p>As a result, the nav items are evenly distributed within the nav area.</p>
             <ul>
